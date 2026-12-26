@@ -14,9 +14,9 @@
 
 ## [SpendGuard](https://github.com/huilinpan/spendguard#readme) · 采购付款审核与合同取证
 
-**[体验模拟五单 ↗](https://spendguard-115w.onrender.com/ingest?sample=1)**　·　[分期错判复现](https://spendguard-115w.onrender.com/installment)　·　[架构与实现](https://github.com/huilinpan/spendguard#架构与职责)
+**[打开 SpendGuard 首页 ↗](https://spendguard-115w.onrender.com/)**　·　[五单审核](https://spendguard-115w.onrender.com/ingest?book=empty)　·　[合同调查](https://spendguard-115w.onrender.com/contract-demo?case=P4-06&view=replay)　·　[架构与实现](https://github.com/huilinpan/spendguard#架构与职责)
 
-[![SpendGuard 关联五单并结合付款历史计算可用额度。点击查看超额 14000 元的案例。](https://raw.githubusercontent.com/huilinpan/spendguard/main/docs/overview.png)](https://spendguard-115w.onrender.com/installment)
+[![SpendGuard 关联五单并结合付款历史计算可用额度。点击打开演示首页。](https://raw.githubusercontent.com/huilinpan/spendguard/main/docs/overview.png)](https://spendguard-115w.onrender.com/)
 
 用 15 条规则核对金额、数量和履约条件，按需回查合同条款。[离线取证实验](https://github.com/huilinpan/spendguard/blob/main/docs/取证策略对照.md)中，BM25 和 BGE 各答对 20/24 题，但在 6 道缺证题上分别误引 **0 次和 3 次**。
 
